@@ -2,6 +2,20 @@
   {
     "week": 42,
     "category": "github",
+    "date": "2026-12-01",
+    "title": "GitHub Copilot CLI 1.0.118",
+    "summary": "Show a concise transcript by default: each run of tool calls folds into one row. Ctrl+O steps through collapsed, grouped and detailed views; /settings timelineExpansion sets one.; Add an SDK session option to exclude session-owned extensions while keeping other extension sources available; Set `COPILOT_ALLOW_PROCESS_SPAWN=0` before starting Copilot",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 42,
+    "category": "github",
     "date": "2026-11-27",
     "title": "GitHub Copilot CLI 1.0.117",
     "summary": "Add sandbox.userPolicy.network.extraCaCertificates, in user or managed settings, to trust custom CA certificates for sandboxed commands through TLS-intercepting proxies; Add explicit tool exposure so custom agents can opt in to tools; Fix Page Down stalling at a pinned prompt in a 10-row terminal with tabs enabled.; Approving an MCP server's tools ",
