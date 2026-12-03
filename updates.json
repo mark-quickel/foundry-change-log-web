@@ -2,6 +2,20 @@
   {
     "week": 42,
     "category": "github",
+    "date": "2026-12-02",
+    "title": "GitHub Copilot CLI 1.0.119",
+    "summary": "Enable the Change session directory tool in Settings to let the agent move the session's tools to another existing directory mid-session without reloading project configuration.; Automatically resume saved local Copilot CLI sessions when a terminal that supports the Program Resume Protocol (OSC 7577) restarts.; Plugin updates report which plugins c",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 42,
+    "category": "github",
     "date": "2026-12-01",
     "title": "GitHub Copilot CLI 1.0.118",
     "summary": "Show a concise transcript by default: each run of tool calls folds into one row. Ctrl+O steps through collapsed, grouped and detailed views; /settings timelineExpansion sets one.; Add an SDK session option to exclude session-owned extensions while keeping other extension sources available; Set `COPILOT_ALLOW_PROCESS_SPAWN=0` before starting Copilot",
