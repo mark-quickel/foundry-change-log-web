@@ -2,6 +2,20 @@
   {
     "week": 42,
     "category": "github",
+    "date": "2026-12-04",
+    "title": "GitHub Copilot CLI 1.0.121",
+    "summary": "Use the new `transparentBackground` setting in `/settings` to keep your terminal's background and transparency while using the GitHub theme.; Install marketplace plugins from HTTPS ZIP archives, with optional SHA-256 verification.; Show follow-up questions that previously failed to appear when models such as Gemini used uppercase field types.; Show",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 42,
+    "category": "github",
     "date": "2026-12-03",
     "title": "GitHub Copilot CLI 1.0.120",
     "summary": "Add the repeatable `--extension-preload` flag to load trusted Node.js modules before extensions start in local CLI sessions.; Use `--blind` with `--model` to hide the selected model in the terminal during blind evaluations.; Approve a user-installed extension once for all repositories and folders, or only for folders under the current location's pa",
