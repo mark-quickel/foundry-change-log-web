@@ -2,6 +2,20 @@
   {
     "week": 44,
     "category": "github",
+    "date": "2026-12-08",
+    "title": "GitHub Copilot CLI 1.0.123",
+    "summary": "Copilot CLI warns when skill information is shortened or omitted because it exceeds the prompt budget and points to `SKILL_CHAR_BUDGET` to adjust the limit.; Opt in to programmatic tool calling in /settings. It is off by default, and changes take effect after restarting Copilot CLI.; The footer no longer flashes the previous branch's pull request n",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 44,
+    "category": "github",
     "date": "2026-12-07",
     "title": "GitHub Copilot CLI 1.0.122",
     "summary": "Allow organizations to permit allow-all mode only with mandatory sandbox enforcement, while keeping external tools separately authorized; Set `workspaceIndependent: true` in your MCP config to make tools from eligible local MCP servers available faster across workspaces.; Local sessions keep the Copilot Fusion tier pinned by your organization when ",
