@@ -2,6 +2,20 @@
   {
     "week": 44,
     "category": "github",
+    "date": "2026-12-09",
+    "title": "GitHub Copilot CLI 1.0.124",
+    "summary": "Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information.; Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection.; Set sandbox filesystem rules separately for Windows, Linux, and macOS using `sandbox.userPolicy.filesystem.platforms` in your CL",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 44,
+    "category": "github",
     "date": "2026-12-08",
     "title": "GitHub Copilot CLI 1.0.123",
     "summary": "Copilot CLI warns when skill information is shortened or omitted because it exceeds the prompt budget and points to `SKILL_CHAR_BUDGET` to adjust the limit.; Opt in to programmatic tool calling in /settings. It is off by default, and changes take effect after restarting Copilot CLI.; The footer no longer flashes the previous branch's pull request n",
