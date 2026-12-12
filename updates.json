@@ -2,6 +2,20 @@
   {
     "week": 44,
     "category": "github",
+    "date": "2026-12-11",
+    "title": "GitHub Copilot CLI 1.0.125",
+    "summary": "Let ACP clients send follow-up messages to Copilot during an active turn without cancelling or restarting it; On macOS, sandbox settings let you allow Mach service lookups by prefix and global Mach service registration by name or prefix.; Press `i` on a Connector in `/config mcp` to view its documentation and upstream MCP endpoints when available.;",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 44,
+    "category": "github",
     "date": "2026-12-09",
     "title": "GitHub Copilot CLI 1.0.124",
     "summary": "Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information.; Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection.; Set sandbox filesystem rules separately for Windows, Linux, and macOS using `sandbox.userPolicy.filesystem.platforms` in your CL",
