@@ -2,6 +2,20 @@
   {
     "week": 44,
     "category": "github",
+    "date": "2026-12-14",
+    "title": "GitHub Copilot CLI 1.0.126",
+    "summary": "Add GPT-6.3 Astra to the model picker for accounts with access.; Use the `reasoningSummary` setting to choose automatic, concise, detailed, or no reasoning summaries in Copilot CLI.; Copilot CLI in headless server mode reuses MCP OAuth sign-ins across processes that share the same COPILOT_HOME.; When you hit an account-wide request limit, Copilot C",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 44,
+    "category": "github",
     "date": "2026-12-11",
     "title": "GitHub Copilot CLI 1.0.125",
     "summary": "Let ACP clients send follow-up messages to Copilot during an active turn without cancelling or restarting it; On macOS, sandbox settings let you allow Mach service lookups by prefix and global Mach service registration by name or prefix.; Press `i` on a Connector in `/config mcp` to view its documentation and upstream MCP endpoints when available.;",
