@@ -2,6 +2,20 @@
   {
     "week": 44,
     "category": "github",
+    "date": "2026-12-16",
+    "title": "GitHub Copilot CLI 1.0.128",
+    "summary": "Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions.; Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra.; Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default.; Switch to an available Copilot model when your curre",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 44,
+    "category": "github",
     "date": "2026-12-15",
     "title": "GitHub Copilot CLI 1.0.127",
     "summary": "Fix inflated context usage estimates after GPT's hosted tool search loads MCP tools.; Restarting `copilot --host-environment` keeps projects added by connected clients available under the same IDs in the same workspace.; .NET builds with SourceLink work in sandboxed shell commands without requiring access to your global Git config.; Keep queued pro",
