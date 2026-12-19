@@ -2,6 +2,20 @@
   {
     "week": 44,
     "category": "github",
+    "date": "2026-12-18",
+    "title": "GitHub Copilot CLI 1.0.129",
+    "summary": "Save folder access for future sessions in the same repository with `/add-dir <dir> --save` or eligible permission prompts. View saved folders with `/list-dirs` and revoke access with `/remove-dir`.; Load project skills from `.copilot/skills/` and MCP servers from `.copilot/mcp-config.json` in trusted workspaces.; Disable built-in Computer Use by de",
+    "impact": "Update your Copilot CLI to get the latest features and bug fixes.",
+    "links": [
+      {
+        "label": "Changelog",
+        "url": "https://github.com/github/copilot-cli/blob/main/changelog.md"
+      }
+    ]
+  },
+  {
+    "week": 44,
+    "category": "github",
     "date": "2026-12-16",
     "title": "GitHub Copilot CLI 1.0.128",
     "summary": "Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions.; Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra.; Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default.; Switch to an available Copilot model when your curre",
